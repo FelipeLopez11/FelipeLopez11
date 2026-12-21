@@ -10,3 +10,4 @@ Técnico en Desarrollo de Software  con enfoque en **Soporte TI Nivel 1** y **De
 ### Proyectos destacados
 - **[Proyecto-Final-Talent-Tech](https://github.com/FelipeLopez11/Proyecto-Final-Talent-Tech):** Proyecto final de programación web del bootcamp Talento Tech (Grupo 1).
 - **InventarioConaltura / ConStock *(Estud-IA, EAFIT — repositorio colaborativo privado)*:** Desarrollo web colaborativo con HTML, CSS, JavaScript y configuración básica de Firebase/Firestore, incluyendo elaboración de documentación técnica de apoyo para el equipo.
+- **[lista-de-tareas-js](https://github.com/FelipeLopez11/lista-de-tareas-js):** Gestión de tareas en JavaScript puro con modo oscuro, filtros por estado, etiquetas de prioridad y fechas.
